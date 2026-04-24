@@ -105,7 +105,7 @@ export function Onboarding() {
         <button
           onClick={() => step < 2 ? setStep((step + 1) as 0 | 1 | 2) : finish()}
           disabled={step === 2 && !name.trim()}
-          className="w-full max-w-sm rounded-2xl py-4 font-semibold text-primary-foreground shadow-lg transition-all active:scale-[0.98] disabled:opacity-40"
+          className="mb-10 w-full max-w-sm rounded-2xl py-4 font-semibold text-primary-foreground shadow-lg transition-all active:scale-[0.98] disabled:opacity-40"
           style={{ background: "var(--gradient-primary)" }}
         >
           {step === 2 ? tr.getStarted : tr.continue}

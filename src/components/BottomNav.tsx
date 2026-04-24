@@ -33,7 +33,7 @@ export function BottomNav({ value, onChange }: { value: ViewName; onChange: (v: 
               key={it.id}
               onClick={() => onChange(it.id)}
               aria-label={it.label}
-              className="relative flex items-center justify-center h-11 rounded-full transition-all"
+              className="relative flex items-center justify-center h-11 rounded-full transition-all "
               style={{ width: active ? "auto" : "44px", paddingLeft: active ? 16 : 0, paddingRight: active ? 16 : 0 }}
             >
               {active && (
